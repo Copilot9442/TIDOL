@@ -1,3 +1,4 @@
+<h1> <b> THIS PROJECT IS CURRENTLY ON HOLD UNTIL I GET A HOLD OF A MAC WITH AN APPLE SILICON CHIP</b></h1>
 <h1><b>the purpose of this project</b></h1>
 The purpose of this project is to find a way to make Apple's TouchID they use on their macbook and magic keyboards work on linux by any means neccesary until Apple sends me a cease or desist or I get bored of this project,
 in that case, I might transfer this repo to another user who does want to continue the project if possible (kinda new to github).
